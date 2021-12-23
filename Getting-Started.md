@@ -1,8 +1,8 @@
 # Get your website up and running fast!
 [[coming soon...]]
 ----
-`
-<!DOCTYPE html>
+
+`<!DOCTYPE html>
 <html>
 <head>
 <title>My First JanusWeb Room</title>
@@ -15,6 +15,6 @@
 </Room>
 </FireBoxRoom>
 </janus-viewer>
+<script src="https://lbgrid.com/1.5.33/janusweb.js"></script>
 </body>
-</html>
-`
+</html>`
