@@ -1,1 +1,1 @@
-Littlebird Hyperport does not offer support for the JanusWeb Project. For core support, see the **[Original Project](https://github.com/jbaicoianu/janusweb)**
+Littlebird Metaverse does not offer support for the JanusWeb Project. For core support, see the **[Original Project](https://github.com/jbaicoianu/janusweb)**
